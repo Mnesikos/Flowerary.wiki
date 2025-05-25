@@ -26,8 +26,27 @@ An empty pollen jar may be used to collect pollen by holding it in the hand and 
 | Wither Rose | Black | Wilted |
 
 ### Flower breeding
-Using a filled pollen jar on a vanilla flower will use up the pollen and give you seeds. The flower the pollen jar is used on will influence the type of flower for the resulting seeds, with a 20% chance to mutate into a hybrid flower species.
+Using a filled pollen jar on a vanilla flower will use up the pollen, return an empty pollen jar, and give you new flower seeds. The flower the pollen jar is used on will influence the species of flower for the resulting seeds, with a 20% chance to mutate into a hybrid flower species.
 
 | Flower | Hybrid Flower |
 | --- | --- |
-|  |  |
+| Allium | Daffodil |
+| Azure Bluet | Dianthus |
+| Blue Orchid | Lantanas |
+| Cornflower | Chicory |
+| Dandelion | Wildflower |
+| Lilac | Lavender |
+| Lily of the Valley | Hibiscus |
+| Oxeye Daisy | Clover |
+| Peony | Foxglove |
+| Pink Petals | Alyssum |
+| Pitcher Plant | Impala Lily |
+| Poppy | Poppies |
+| Rose Bush | Rose Bushlet, Rose |
+| Sunflower | Blazing Star |
+| Torchflower | Bromeliad |
+| Orange Tulip | Bougainvillea |
+| Pink Tulip | Jasmine |
+| Red Tulip | Hyacinth |
+| White Tulip | Clematis |
+| Wither Rose | Fairy Rose |
