@@ -1,5 +1,5 @@
 # Flowerary
-This is the **official Flowerary wiki**!
+This is the **official Flowerary wiki**! Looking for the discord? [Join here!](https://discord.gg/8gRHcgJ)
 
 <img src="https://media.forgecdn.net/attachments/1199/182/2025-05-24_19-21-34-png.png" width="1000px">
 
