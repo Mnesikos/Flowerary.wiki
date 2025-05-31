@@ -1,3 +1,5 @@
+An **allium** is a vanilla flower that can be hybridized into new colors.
+
 | Red | Orange | Yellow | Lime | Mint | Cyan | Blue | Light Blue | Lavender |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ![red_allium](https://github.com/user-attachments/assets/d66a9273-ec33-4b9a-b9d9-c9b918aaf1a5) | ![orange_allium](https://github.com/user-attachments/assets/b6392e0b-6b41-489b-b30b-2ec8cddfb778) | ![yellow_allium](https://github.com/user-attachments/assets/1c2788ae-9c73-4f1e-af7a-aae28bd1c5c1) | ![lime_allium](https://github.com/user-attachments/assets/1aa13831-f076-4b0e-ba6d-6770f4bc2454) | ![mint_allium](https://github.com/user-attachments/assets/da93d4cd-b50b-49cc-b24f-1681ad42f3de) | ![cyan_allium](https://github.com/user-attachments/assets/27658590-ba69-4280-8dd0-df6973981141) | ![blue_allium](https://github.com/user-attachments/assets/8714a9c9-5958-4d4e-99f7-109196d14256) | ![light_blue_allium](https://github.com/user-attachments/assets/e1522a6b-d43e-436e-8c5b-bbccc427fbe7) | ![lavender_allium](https://github.com/user-attachments/assets/abd8df2b-3bea-4a46-9432-1cd0a28381ab) |
