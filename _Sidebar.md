@@ -1,4 +1,4 @@
-## [[Home]]
+### [[Home]]
 [[How to download|home#how-to-download]]
 
 ## [[Pollen Jar]]
