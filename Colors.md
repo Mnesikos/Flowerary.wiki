@@ -1,4 +1,4 @@
-Flowerary adds 18 colors for each [[flower species|flowers]]. Each color has a correlating vanilla dye that its flowers will craft into.
+Flowerary adds 18 colors for each [[flower species|flowers]]. Each color has a [[correlating vanilla dye|Colors#dye-correlation]] that its flowers will craft into.
 
 ### Vanilla colors
 Vanilla colors come directly from vanilla flowers.
