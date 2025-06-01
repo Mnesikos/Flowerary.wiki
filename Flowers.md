@@ -1,4 +1,4 @@
-All vanilla flowers have a new Flowerary colored version, as well as at least 1 new hybrid species. They are primarily used for decoration and can be crafted into dyes.
+All vanilla flowers have a new Flowerary colored version, as well as at least 1 new hybrid species. They are primarily used for decoration and can be crafted into [[dyes|colors]].
 
 ## Vanilla species
 [<img align="right" src="https://github.com/user-attachments/assets/0bb4b7f2-d573-4fc5-b4d4-7212053c6c58" width="400px">]: #
