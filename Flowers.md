@@ -1,4 +1,4 @@
-All vanilla flowers will provide new Flowerary variants of themselves and at least 1 new [[hybrid species|Pollen-Jar#flower-breeding]]. They are primarily used for decoration and can be crafted into [[dyes|colors]].
+All vanilla flowers will provide new Flowerary variants of themselves and at least 1 new [[hybrid species|Pollen-Jar#flower-breeding]]. They are primarily used for decoration and can be crafted into [[dyes|Colors#dye-correlation]].
 
 ## Vanilla species
 [<img align="right" src="https://github.com/user-attachments/assets/0bb4b7f2-d573-4fc5-b4d4-7212053c6c58" width="400px">]: #
