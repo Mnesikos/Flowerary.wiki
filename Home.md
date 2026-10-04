@@ -14,4 +14,4 @@ Drop the mod file directly in your minecraft instance's `/mods` folder. Alternat
 NEVER download Flowerary from any website that isn't curseforge.com or modrinth.com!! Other websites steal mod files and upload them without the author's permission; these files can be corrupted and possibly even give your computer a virus. [Stop mod reposts!](https://stopmodreposts.org/)
 
 ## Modpacks
-You are permitted to add Flowerary to your modpack; however, all public modpacks must be through Curseforge or Modrinth. Public redistribution of Flowerary is **not** permitted. Support me and my work by downloading the mod from Curseforge or Modrinth!
+You are permitted to add Flowerary to your modpack! Support me and my work by downloading the mod directly from Curseforge or Modrinth.
